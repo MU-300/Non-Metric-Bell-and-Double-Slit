@@ -1,5 +1,5 @@
 # Non-Metric Bell Inequality & Double-Slit Interference  
-## 計量なきベルの不等式と二重スリット干渉の統一的導出
+## 非計量によるベルの不等式と二重スリット干渉の統一的導出
 
 **License:** CC0 1.0 Universal (Public Domain) | **Author:** Moriaki Mizuno (MU-300)  
 **Parent Monograph:** [Principal Ideal Cosmology](https://github.com/MU-300/Principal-Ideal-Cosmology)
