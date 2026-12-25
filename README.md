@@ -34,13 +34,13 @@ This repository demonstrates—in bottom-up order from **1 node** to **2 nodes**
 #### 日本語
 
 > **Q1. ベルの不等式や「非局所性」は、そもそも空間の距離や時間・光速（計量 $g_{\mu\nu}$）を前提にした概念ではないのか？**  
-> **A1.** ベルの不等式（CHSH不等式など）の数学的導出そのものには計量は必須ではなく、実在性と統計的独立性のみが使われています。しかし、「遠く離れた場所へ光速を超えて影響が及ばない（局所性）」という物理的解釈には時空の計量が深く関わっています。連続時間や距離を排し、**逐次フレームレート（$C_n$）** を公理に置く **Principal Ideal Cosmology** では、「光速」の制約は離散フレームごとの更新ルールと直交射影（$P_1 + P_2 = I$）の代数的な制約に置き換わります。
+> **A1.** ベルの不等式（CHSH不等式など）の数学的導出そのものには計量は必須ではなく、実在性と統計的独立性のみが使われています。しかし、「遠く離れた場所へ光速を超えて影響が及ばない（局所性）」という物理的解釈には時空の計量が深く関わっています。連続時間や距離を排し、**逐次フレームレート（ $C_n$ ）** を公理に置く **Principal Ideal Cosmology** では、「光速」の制約は離散フレームごとの更新ルールと直交射影（ $P_1 + P_2 = I$ ）の代数的な制約に置き換わります。
 
 > **Q2. なぜ $2\sqrt{2}$ という数字が現れ、それが二重スリット干渉とどう同じ背景でつながるのか？**  
-> **A2.** 係数 $\frac{1}{\sqrt{2}} = \cos(\pi/4)$（$\pm 45^\circ$ 分解）は、直交する2つの基底を等重みで重ね合わせたときに **ノルムを $1$ に保つ唯一の係数** です。1粒子の二重スリット干渉も、2粒子のベル不等式も、この「ノルムを保つ $\pm 45^\circ$ の幾何学的振幅」という全く同じ背景から生じます。2つのノードを単一の単項イデアル（反対称共有状態）で束ねて角度差の相関 $-\cos(\theta_a - \theta_b)$ をとると、$\pi/4$ の対称角度において $4 \times \frac{1}{\sqrt{2}} = 2\sqrt{2}$ がそのまま現れます。
+> **A2.** 係数 $\frac{1}{\sqrt{2}} = \cos(\pi/4)$（ $\pm 45^\circ$  分解）は、直交する2つの基底を等重みで重ね合わせたときに **ノルムを $1$ に保つ唯一の係数** です。1粒子の二重スリット干渉も、2粒子のベル不等式も、この「ノルムを保つ $\pm 45^\circ$ の幾何学的振幅」という全く同じ背景から生じます。2つのノードを単一の単項イデアル（反対称共有状態）で束ねて角度差の相関 $-\cos(\theta_a - \theta_b)$ をとると、 $\pi/4$  の対称角度において $4 \times \frac{1}{\sqrt{2}} = 2\sqrt{2}$ がそのまま現れます。
 
-> **Q3. 2つのノードが同じ単項イデアル（$P_2$）で束ねられているなら、なぜ一方から他方へ意図的な制御信号を送れないのか？**  
-> **A3.** **逐次フレームレート（$C_n$）** のもとでは、$P_1$ への射影確定（および $P_2$ 自由度の丸め込み・アポトーシス）は同一フレーム内で完結する不可逆な処理だからです。一方の設定（$\theta_a$）が他方の出力統計を割り込んで書き換えるための別経路や中間フレームは存在しません。したがって、同じ単項イデアルに由来する「相関（同期）」は必然的に現れますが、「意図的な制御信号（通信）」が通らないことも構造上必然です。
+> **Q3. 2つのノードが同じ単項イデアル（ $P_2$ ）で束ねられているなら、なぜ一方から他方へ意図的な制御信号を送れないのか？**  
+> **A3.** **逐次フレームレート（ $C_n$ ）** のもとでは、 $P_1$  への射影確定（および $P_2$ 自由度の丸め込み・アポトーシス）は同一フレーム内で完結する不可逆な処理だからです。一方の設定（ $\theta_a$ ）が他方の出力統計を割り込んで書き換えるための別経路や中間フレームは存在しません。したがって、同じ単項イデアルに由来する「相関（同期）」は必然的に現れますが、「意図的な制御信号（通信）」が通らないことも構造上必然です。
 
 ---
 
@@ -69,7 +69,7 @@ Applying the exact same rotation-aligned orthogonal projections yields:
 - **CHSH maximum at $(0^\circ, 90^\circ)$ and $(45^\circ, 135^\circ)$:** $S = 4 \times \frac{1}{\sqrt{2}} = 2\sqrt{2} \approx 2.8284$
 - **Node $B$ marginal expectation:** $\langle \sigma(\theta_b) \rangle_B = 0$ (independent of $\theta_a$; no intentional control signal)
 
-*(Note: While the curve diverges maximally from the classical linear bound at $\theta = \arcsin(2/\pi) \approx 39.5^\circ$ and $140.5^\circ$, the 4-term symmetric CHSH score reaches its maximum at the $45^\circ$ / $135^\circ$ balance points.)*
+(Note: While the curve diverges maximally from the classical linear bound at $\theta = \arcsin(2/\pi) \approx 39.5^\circ$ and $140.5^\circ$, the 4-term symmetric CHSH score reaches its maximum at the $45^\circ$ / $135^\circ$ balance points.)*
 
 ![Bell Correlation](bell_cn_projection.png)
 
