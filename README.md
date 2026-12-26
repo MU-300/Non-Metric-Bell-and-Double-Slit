@@ -66,6 +66,31 @@ This repository demonstrates—in bottom-up order from **1 node** to **2 nodes**
 3. **意図的制御信号の不在（非操作性）の構造的必然性**  
    **逐次フレームレート（ $Cn$ ）** のもとでは、 $P_1$  への射影確定（および $P_2$ 自由度の丸め込み・アポトーシス）は同一フレーム内で完結する不可逆な処理である。一方の設定（ $\theta_a$ ）が他方の出力統計を割り込んで書き換えるための別経路や中間フレームは存在しない。したがって、同じ単項イデアルに由来する「相関（同期）」は必然的に現れるが、「意図的な制御信号（通信）」が通らないことも構造上必然となる。
 
+#### Comparative Summary / 既存理論との比較
+
+##### English
+
+| Aspect | Classical (Local Realism) | Standard Quantum Mechanics | Principal Ideal Cosmology |
+| :--- | :--- | :--- | :--- |
+| **Normalization** | L1 norm (sum of probabilities)<br>$p_1 + p_2 = 1$ (equal: $\frac{1}{2}$) | L2 norm (sum of squared amplitudes)<br>$\|c_1\|^2 + \|c_2\|^2 = 1$ (equal: $\frac{1}{\sqrt{2}}$) | Geometric/algebraic norm preservation<br>$P_1 + P_2 = 1$ ($\pm 45^\circ / \frac{1}{\sqrt{2}}$) |
+| **Meaning of "1"** | Total probability of events (100%) | Total detection probability (Born rule) | Unit element of the principal ideal |
+| **Time & Distance** | Continuous metric $g_{\mu\nu}$ and light speed $c$ | Continuous metric $g_{\mu\nu}$ and light speed $c$ | Metric-free; discrete sequential frame rate $C_n$ |
+| **Coherence /<br>Phase Sync** | N/A (independent particle behavior) | Phase alignment of waves/particles in continuous spacetime (**coherent**) | **Label unnecessary**: orthogonal projection ($P_1 + P_2 = 1$) from one shared ideal & $C_n$ sync |
+| **Origin of Correlation** | Pre-shared script (hidden variables) | Entangled state vector (non-local correlation) | Two-node projections bundled by one principal ideal |
+| **Max 2-Node Correlation** | $\|S\| \le 2$ | $\|S\| = 2\sqrt{2} \approx 2.828$<br>(evaluated via CHSH metric) | Reproduces $4 \times \frac{1}{\sqrt{2}} = 2\sqrt{2}$ from $\pm 45^\circ$ projections |
+| **No-Signaling** | Subluminal signal constraint | Speed of light + no-signaling theorem (50:50 marginals) | Irreversible projection within the same $C_n$ frame |
+
+##### 日本語
+
+| 比較項目 | 古典論（局所実在論） | 標準的な量子力学 | Principal Ideal Cosmology（本体系） |
+| :--- | :--- | :--- | :--- |
+| **正規化・保存則** | 確率の和（L1ノルム）<br>$p_1 + p_2 = 1$（等重み $\frac{1}{2}$） | 確率振幅の2乗和（L2ノルム）<br>$\|c_1\|^2 + \|c_2\|^2 = 1$（等重み $\frac{1}{\sqrt{2}}$） | 直交射影のノルム保存（幾何学的・代数的）<br>$P_1 + P_2 = 1$（ $\pm 45^\circ / \frac{1}{\sqrt{2}}$ ） |
+| **「1」の解釈** | 起こりうる事象の確率の合計（100%） | 観測される確率の合計（ボルンの規則） | 単項イデアルの単位元（全体構造の保存） |
+| **時間・距離の扱い** | 連続時空の計量 $g_{\mu\nu}$ と光速 $c$ | 連続時空の計量 $g_{\mu\nu}$ と光速 $c$ | 計量なし（非計量）・逐次フレームレート $C_n$ |
+| **コヒーレンス／<br>位相同期の捉え方** | 概念なし（独立した粒子の振る舞い） | 連続時間・空間で複数の波や粒子の位相が揃う状態（**コヒーレント**） | **ラベル不要**：共有された単項イデアルからの直交射影（ $P_1 + P_2 = 1$ ）と $C_n$ の位相同期 |
+| **相関の起源** | 事前共有された台本（隠れた変数） | もつれ状態ベクトル（非局所相関） | 単一の単項イデアルで束ねられた2ノードの射影 |
+| **2ノード相関の最大値** | $\|S\| \le 2$ | $\|S\| = 2\sqrt{2} \approx 2.828$<br>（CHSH指標での評価） | $\pm 45^\circ$ の射影和として $4 \times \frac{1}{\sqrt{2}} = 2\sqrt{2}$ を再現 |
+| **通信・操作の不可性** | 光速以下の信号伝播による制限 | 光速制限＋無信号定理（marginal 50:50） | 同一フレーム $C_n$ 内の不可逆な射影確定（割り込み経路なし） |
 ---
 
 ### 3. Step 1: Single-Node Projection (Double-Slit / Malus's Law)
