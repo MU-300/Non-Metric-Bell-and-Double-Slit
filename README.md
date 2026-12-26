@@ -3,6 +3,7 @@
 
 * **Author / 著者:** Moriaki Mizuno (`MU-300`)
 * **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
+* [![DOI](https://zenodo.org/badge/github/1511864849.svg)](https://doi.org/10.5281/zenodo.25654428)
 * [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 * **Disclaimer / 免責事項（無保証）：**  
 > This work is provided **"AS IS"**, without warranty of any kind, express or implied, under CC0 1.0 Universal. The author assumes no liability for any damages or consequences arising from the use of this theoretical framework, documents, or simulation code.  
